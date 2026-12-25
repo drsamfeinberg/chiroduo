@@ -16,6 +16,8 @@ Lightweight relay that accepts Dialpad HS256-signed JWT webhooks and forwards th
 
 The relay never logs request bodies, phone numbers, names, or message text.
 
+Runtime secrets are read from the published app environment on each request.
+
 ## Local development
 
 ```bash
